@@ -82,6 +82,8 @@ Supported `"objectType"` are (with examples):
 ```
 {
   "objectType": "JTabbedPane",
+  "background": "#454545",
+  "foreground": "#ffffff",
   "tab": { //can be removed
   "background": "#3B3B3B",
   "foreground": "#A8A8A8"
