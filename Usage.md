@@ -1,3 +1,14 @@
+First things first - add maven dependency to pom `dependencies` section:
+
+```
+<dependency>
+  <groupId>com.github.benchdoos</groupId>
+  <artifactId>JColorful</artifactId>
+  <version>1.0.0</version>
+</dependency>
+```
+
+
 Usage of JColorful library is pretty simple:
 
 ```
