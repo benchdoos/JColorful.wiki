@@ -101,40 +101,55 @@ To have understand the whole viewing of the v1 contract, you can use `JColorful.
 ```
 {
   "type": "jColorfulTheme",
-  "name": "Dark Gray",
+  "name": "Extremely Black",
   "version": 1,
   "author": "Eugene Zrazhevsky",
   "theme": [
     {
       "objectType": "common",
-      "background": "#333333",
+      "background": "#000000",
       "foreground": "#eeeeee"
     },
     {
+      "objectType": "JButton",
+      "background": "#414141",
+      "foreground": "#BFBFBF"
+    },
+    {
       "objectType": "JProgressBar",
-      "background": "#6D6D6D",
-      "foreground": "#5F5F5F",
+      "background": "#9F9F9F",
+      "foreground": "#333333",
       "string": {
-        "background": "#5F5F5F",
-        "foreground": "#C7C7C7"
+        "background": "#333333",
+        "foreground": "#9F9F9F"
       }
     },
     {
       "objectType": "JTextComponent",
-      "background": "#454545",
+      "background": "#333333",
       "foreground": "#ffffff",
       "caret": "#ffffff",
       "selection": "#9F9F9F"
     },
     {
-      "objectType": "JButton",
-      "background": "#171717",
-      "foreground": "#eeeeee"
+      "objectType": "JTabbedPane",
+      "tab": {
+        "background": "#3B3B3B",
+        "foreground": "#A8A8A8"
+      },
+      "activeTab": {
+        "background": "#000000",
+        "foreground": "#BCBCBC"
+      }
     },
     {
       "objectType": "JTable",
       "head": {
-        "background": "#171717",
+        "background": "#333333",
+        "foreground": "#ffffff"
+      },
+      "selectedRow": {
+        "background": "#9B9B9B",
         "foreground": "#ffffff"
       },
       "row": {
@@ -147,14 +162,42 @@ To have understand the whole viewing of the v1 contract, you can use `JColorful.
       }
     },
     {
-      "objectType": "JTabbedPane",
-      "tab": {
-        "background": "#3B3B3B",
-        "foreground": "#A8A8A8"
+      "objectType": "JComboBox",
+      "button": {
+        "background": "#333333",
+        "foreground": "#000000"
       },
-      "activeTab": {
+      "selectedRow": {
+        "background": "#494949",
+        "foreground": "#ffffff"
+      },
+      "row": {
+        "background": "#777777",
+        "foreground": "#ffffff"
+      }
+    },
+    {
+      "objectType": "JList",
+      "selectedRow": {
+        "background": "#494949",
+        "foreground": "#ffffff"
+      },
+      "row": {
+        "background": "#777777",
+        "foreground": "#ffffff"
+      }
+    },
+    {
+      "objectType": "JTree",
+      "background": "#000000",
+      "foreground": "#ffffff",
+      "selectedRow": {
+        "background": "#494949",
+        "foreground": "#ffffff"
+      },
+      "row": {
         "background": "#000000",
-        "foreground": "#BCBCBC"
+        "foreground": "#ffffff"
       }
     }
   ]
