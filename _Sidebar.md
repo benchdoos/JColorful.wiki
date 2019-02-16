@@ -5,4 +5,4 @@
 * [Elements, colored by UIManager](https://github.com/benchdoos/JColorful/wiki/Elements,-colored-by-UIManager)
 
 [Contracts](https://github.com/benchdoos/JColorful/wiki/Contracts)
-* [Contract-V1](https://github.com/benchdoos/JColorful/wiki/jColorfulTheme-V1-Contract)
+* [Contract-V1](https://github.com/benchdoos/JColorful/wiki/Contract-V1)
