@@ -1,1 +1,1 @@
-Welcome to the JColorful wiki!
+# Welcome to the JColorful wiki!
