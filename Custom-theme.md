@@ -22,4 +22,4 @@ All described rows above are strongly necessary.
 
 For `jColorfulTheme` version 1 colors should stored only in `hex` format (`#fff000`)
 
-To see v.1 `jColorfulTheme` contract go here: [Contract V1](https://github.com/benchdoos/JColorful/wiki/jColorfulTheme-V1-Contract)
+To see v.1 `jColorfulTheme` contract go here: [Contract-V1](https://github.com/benchdoos/JColorful/wiki/Contract-V1)
