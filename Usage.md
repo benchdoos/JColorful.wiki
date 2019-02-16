@@ -2,8 +2,8 @@ Usage of JColorful library is pretty simple:
 
 ```
 JColorful colorful = new JColorful(DefaultThemes.EXTREMELY_BLACK); //you can use default or create own one
-TestWindow testWindow = new TestWindow();
-colorful.colorize(testWindow); // any Component
+TestWindow testWindow = new TestWindow(); //Your `java.awt.Component`
+colorful.colorize(testWindow); //This colorizes your component
 testWindow.setVisible(true);
 ```
 
