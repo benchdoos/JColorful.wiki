@@ -2,7 +2,7 @@ You can use default themes: `JColorful.EXTREMELY_BLACK` or `JColorful.DARK_GRAY`
 
 Or if you want to make custom theme, you should create custom `MyTheme implements com.github.benchdoos.beans.Theme` or use `com.github.benchdoos.beans.ThemeImpl` with json formatter content.
 
-If you use `com.github.benchdoos.beans.Theme` you should use formatted json, simple example: 
+If you use `com.github.benchdoos.beans.ThemeImpl` you should use formatted json, simple example: 
 ```
 {
   "type": "jColorfulTheme",
