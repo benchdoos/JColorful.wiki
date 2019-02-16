@@ -16,5 +16,5 @@ TestWindow testWindow = new TestWindow();
 ```
 But pay attention: this colorizes whole project, because it uses `javax.swing.UIManager` class.
 
-List of such elements (will be here).
+List of such elements: [here](https://github.com/benchdoos/JColorful/wiki/Elemetns,-colored-by-UIManager).
 
