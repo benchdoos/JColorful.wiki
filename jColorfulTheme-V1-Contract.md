@@ -93,9 +93,54 @@ Supported `"objectType"` are (with examples):
     "foreground": "#BCBCBC"
   }
 }
-
+```
+```
+{
+  "objectType": "JComboBox",
+  "button": {
+    "background": "#333333",
+    "foreground": "#000000"
+  },
+  "selectedRow": {
+    "background": "#494949",
+    "foreground": "#ffffff"
+  },
+  "row": {
+    "background": "#777777",
+    "foreground": "#ffffff"
+  }
+}
 ```
 
+```
+{
+  "objectType": "JList",
+  "selectedRow": {
+    "background": "#494949",
+    "foreground": "#ffffff"
+  },
+  "row": {
+    "background": "#777777",
+    "foreground": "#ffffff"
+  }
+}
+```
+
+```
+{
+  "objectType": "JTree",
+  "background": "#000000",
+  "foreground": "#ffffff",
+  "selectedRow": {
+    "background": "#494949",
+    "foreground": "#ffffff"
+  },
+  "row": {
+    "background": "#000000",
+    "foreground": "#ffffff"
+  }
+}
+```
 To have understand the whole viewing of the v1 contract, you can use `JColorful.EXTREMELY_DARK` theme json example:
 
 ```
