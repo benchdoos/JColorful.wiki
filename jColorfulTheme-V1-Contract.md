@@ -93,3 +93,68 @@ Supported `"objectType"` are (with examples):
 }
 
 ```
+
+To have understand the whole viewing of the v1 contract, you can use `JColorful.EXTREMELY_DARK` theme json example:
+
+```
+{
+  "type": "jColorfulTheme",
+  "name": "Dark Gray",
+  "version": 1,
+  "author": "Eugene Zrazhevsky",
+  "theme": [
+    {
+      "objectType": "common",
+      "background": "#333333",
+      "foreground": "#eeeeee"
+    },
+    {
+      "objectType": "JProgressBar",
+      "background": "#6D6D6D",
+      "foreground": "#5F5F5F",
+      "string": {
+        "background": "#5F5F5F",
+        "foreground": "#C7C7C7"
+      }
+    },
+    {
+      "objectType": "JTextComponent",
+      "background": "#454545",
+      "foreground": "#ffffff",
+      "caret": "#ffffff",
+      "selection": "#9F9F9F"
+    },
+    {
+      "objectType": "JButton",
+      "background": "#171717",
+      "foreground": "#eeeeee"
+    },
+    {
+      "objectType": "JTable",
+      "head": {
+        "background": "#171717",
+        "foreground": "#ffffff"
+      },
+      "row": {
+        "background": "#777777",
+        "foreground": "#ffffff"
+      },
+      "editor": {
+        "background": "#E2E2E2",
+        "foreground": "#000000"
+      }
+    },
+    {
+      "objectType": "JTabbedPane",
+      "tab": {
+        "background": "#3B3B3B",
+        "foreground": "#A8A8A8"
+      },
+      "activeTab": {
+        "background": "#000000",
+        "foreground": "#BCBCBC"
+      }
+    }
+  ]
+}
+```
