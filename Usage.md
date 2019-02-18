@@ -8,6 +8,8 @@ First things first - add maven dependency to pom `dependencies` section:
 </dependency>
 ```
 
+Or if you are not using project management and comprehension tools - go to [releases](https://github.com/benchdoos/JColorful/releases/latest) and download needed jars.
+
 
 Usage of JColorful library is pretty simple:
 
