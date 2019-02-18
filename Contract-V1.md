@@ -171,10 +171,10 @@ To have understand the whole viewing of the v1 contract, you can use `JColorful.
     },
     {
       "objectType": "JTextComponent",
-      "background": "#333333",
+      "background": "#232323",
       "foreground": "#ffffff",
       "caret": "#ffffff",
-      "selection": "#9F9F9F"
+      "selection": "#6D6D6D"
     },
     {
       "objectType": "JTabbedPane",
@@ -194,11 +194,11 @@ To have understand the whole viewing of the v1 contract, you can use `JColorful.
         "foreground": "#ffffff"
       },
       "selectedRow": {
-        "background": "#9B9B9B",
+        "background": "#858585",
         "foreground": "#ffffff"
       },
       "row": {
-        "background": "#777777",
+        "background": "#4F4F4F",
         "foreground": "#ffffff"
       },
       "editor": {
@@ -213,22 +213,22 @@ To have understand the whole viewing of the v1 contract, you can use `JColorful.
         "foreground": "#000000"
       },
       "selectedRow": {
-        "background": "#494949",
+        "background": "#858585",
         "foreground": "#ffffff"
       },
       "row": {
-        "background": "#777777",
+        "background": "#4F4F4F",
         "foreground": "#ffffff"
       }
     },
     {
       "objectType": "JList",
       "selectedRow": {
-        "background": "#494949",
+        "background": "#858585",
         "foreground": "#ffffff"
       },
       "row": {
-        "background": "#777777",
+        "background": "#4F4F4F",
         "foreground": "#ffffff"
       }
     },
@@ -237,11 +237,11 @@ To have understand the whole viewing of the v1 contract, you can use `JColorful.
       "background": "#000000",
       "foreground": "#ffffff",
       "selectedRow": {
-        "background": "#494949",
+        "background": "#858585",
         "foreground": "#ffffff"
       },
       "row": {
-        "background": "#000000",
+        "background": "#4F4F4F",
         "foreground": "#ffffff"
       }
     }
