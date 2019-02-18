@@ -4,7 +4,7 @@ First things first - add maven dependency to pom `dependencies` section:
 <dependency>
   <groupId>com.github.benchdoos</groupId>
   <artifactId>JColorful</artifactId>
-  <version>1.0.2</version>
+  <version>1.0.2</version> <!--Check out if there is a new version - https://search.maven.org/search?q=a:JColorful-->
 </dependency>
 ```
 
