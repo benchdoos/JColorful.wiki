@@ -1,6 +1,6 @@
 If you don't like how `DefaultAtomizer `is working, you can create and use your own one.
 
-All you need - is to create new `MyAtomizer implements Atomizer` and set it to JColorful as an argument:
+All you need - is to create new `MyAtomizer implements Atomizer` or realize provided interface `com.github.benchdoos.jcolorful.core.Atomizer` and set it to JColorful as an argument:
 
 ```
 JColorful jc = new JColorful(new Atomizer() {
